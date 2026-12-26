@@ -207,4 +207,4 @@ Si alguno responde con la comunidad por defecto, tienes un hallazgo de auditorí
 |---|---|---|
 | **snmp_exporter** | Docker en el portátil | Traduce SNMP a métricas Prometheus |
 | **mktxp** | Docker en el portátil | Exporter específico de MikroTik |
-| **Zabbix** · **LibreNMS** | [homelab](https://github.com/marksato13/homelab) | Servidores 24/7 con base de datos |
+| **Zabbix** · **LibreNMS** | [ninjainfra-homelab](https://github.com/marksato13/ninjainfra-homelab) | Servidores 24/7 con base de datos |

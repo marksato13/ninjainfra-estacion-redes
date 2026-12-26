@@ -52,7 +52,7 @@ Las librerías están identificadas pero sin uso real todavía. Primer objetivo 
 |---|---|
 | **Terraform** | Sin caso de uso real. Para on-premise no aporta sobre Ansible |
 | **Ansible local** | Debe vivir en un bastión con IP estable, no en un portátil que se suspende |
-| **GNS3 / VirtualBox** | Al [homelab](https://github.com/marksato13/homelab) |
+| **GNS3 / VirtualBox** | Al [ninjainfra-homelab](https://github.com/marksato13/ninjainfra-homelab) |
 
 ---
 

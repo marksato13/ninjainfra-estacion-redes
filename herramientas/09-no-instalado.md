@@ -43,7 +43,7 @@ cd Malcolm && ./scripts/install.py
 # subir PCAP a ./pcap/upload/ y consultar en https://localhost
 ```
 
-→ [homelab](https://github.com/marksato13/homelab)
+→ [ninjainfra-homelab](https://github.com/marksato13/ninjainfra-homelab)
 
 ### Arkime
 
@@ -150,7 +150,7 @@ graph TD
     R -->|"< 2 GB"| S{"¿Tiene que estar<br/>siempre encendida?"}
     R -->|"> 4 GB"| HL["homelab"]
 
-    S -->|No| WS["neteng-workstation<br/>nativa o Docker"]
+    S -->|No| WS["ninjainfra-estacion-redes<br/>nativa o Docker"]
     S -->|Sí| HL
 
     WS --> C{"¿Necesita NIC<br/>en promiscuo?"}

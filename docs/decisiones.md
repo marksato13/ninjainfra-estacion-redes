@@ -58,7 +58,7 @@ WinSCP ya cubre SFTP y SCP, e integra editor remoto y sincronización de carpeta
 
 | Descartado | Motivo |
 |---|---|
-| **GNS3 / VirtualBox** | Al [homelab](https://github.com/marksato13/homelab). Un emulador de topologías compitiendo por 15.6 GB con el resto del entorno no rinde |
+| **GNS3 / VirtualBox** | Al [ninjainfra-homelab](https://github.com/marksato13/ninjainfra-homelab). Un emulador de topologías compitiendo por 15.6 GB con el resto del entorno no rinde |
 | **Wazuh / Zabbix / LibreNMS en local** | Son servidores 24/7. Un portátil que se suspende no monitoriza nada |
 | **Malcolm** | Pide 16 GB dedicados. Imposible aquí |
 | **WinMTR** | Abandonado desde 2015 |

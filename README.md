@@ -1,10 +1,12 @@
-# neteng-workstation
+# ninjainfra-estacion-redes
 
 > Entorno de trabajo documentado y reproducible para ingeniería de redes e infraestructura, sobre Windows 11 + WSL2.
 
+> **Tipo de repo:** Lab e investigación, según el estándar de repos de Ninja Tech. Es el equipo de trabajo propio, sin cliente. Es público, así que no lleva direcciones reales, usuarios ni claves.
+
 Este repositorio documenta **qué herramientas tengo instaladas, por qué cada una, y cómo reinstalarlas desde cero**. No es una lista de deseos: todo lo que aparece como instalado está verificado en la máquina, con versión.
 
-Para lo que **no cabe en un portátil** —Malcolm, Wazuh, Arkime, Zabbix server— existe un repositorio aparte: **[homelab](https://github.com/marksato13/homelab)**.
+Para lo que **no cabe en un portátil** —Malcolm, Wazuh, Arkime, Zabbix server— existe un repositorio aparte: **[ninjainfra-homelab](https://github.com/marksato13/ninjainfra-homelab)**.
 
 ---
 
@@ -109,6 +111,22 @@ Una guía por herramienta: qué hace por dentro, cuándo sacarla y comandos real
 | **[docs/decisiones.md](docs/decisiones.md)** | Por qué elegí cada herramienta y qué descarté |
 | **[docs/pendiente.md](docs/pendiente.md)** | Lo que falta y por qué todavía no está |
 | **[scripts/](scripts/)** | Scripts propios de mantenimiento del equipo |
+
+---
+
+## Estructura y estado
+
+| Carpeta | Qué guarda |
+|---|---|
+| [docs/](docs/README.md) | Decisiones, pendientes y proyectos open source del sector |
+| [herramientas/](herramientas/README.md) | Una guía por herramienta, numeradas del 01 al 09 |
+| [windows/](windows/README.md) | Instalación en Windows, paso a paso |
+| [wsl/](wsl/README.md) | Instalación en WSL2 con Ubuntu |
+| [scripts/](scripts/README.md) | Scripts propios de mantenimiento del equipo |
+
+**Qué hay montado:** lo que lista el inventario de arriba, verificado en la máquina de referencia con su versión.
+
+**Qué falta:** está en [docs/pendiente.md](docs/pendiente.md), con el motivo de cada cosa.
 
 ---
 

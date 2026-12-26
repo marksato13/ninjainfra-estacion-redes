@@ -65,7 +65,7 @@ docker run --rm -v "$PWD:/data" -w /data zeek/zeek:latest zeek -r captura.pcap
 | [librenms/librenms](https://github.com/librenms/librenms) | 4 908 | Servidor 24/7 con base de datos |
 | [khuedoan/homelab](https://github.com/khuedoan/homelab) | 9 637 | Es un cluster Kubernetes sobre bare metal |
 
-**Malcolm merece un párrafo.** Es de la CISA y junta Zeek + Suricata + Arkime + OpenSearch en un `docker-compose`, con los dashboards ya hechos. Le das un PCAP y te devuelve el análisis. Para trabajo sobre detección de anomalías en tráfico es la pieza central — y es justo la que no entra en el portátil. Va al [homelab](https://github.com/marksato13/homelab).
+**Malcolm merece un párrafo.** Es de la CISA y junta Zeek + Suricata + Arkime + OpenSearch en un `docker-compose`, con los dashboards ya hechos. Le das un PCAP y te devuelve el análisis. Para trabajo sobre detección de anomalías en tráfico es la pieza central — y es justo la que no entra en el portátil. Va al [ninjainfra-homelab](https://github.com/marksato13/ninjainfra-homelab).
 
 ---
 
